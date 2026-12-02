@@ -1,13 +1,42 @@
 export const lines = {
-  magenta: {
-    name: "Magenta Line",
-    color: "#d6247d",
-    stations: ["Botanical Garden", "Okhla Bird Sanctuary", "Kalindi Kunj", "Jasola Vihar Shaheen Bagh"],
-    directions: {
-      forward: "Janakpuri West ki taraf",
-      backward: "Botanical Garden ki taraf",
-    },
-  },
+ 
+magenta: {
+  name: "Magenta Line",
+  color: "#d6247d",
+  stations: [
+    "Krishna Park Extension",
+    "Janakpuri West",
+    "Dabri Mor - Janakpuri South",
+    "Dashrath Puri",
+    "Palam",
+    "Sadar Bazar Cantonment",
+    "Terminal 1-IGI Airport",
+    "Shankar Vihar",
+    "Vasant Vihar",
+    "Munirka",
+    "R.K. Puram",
+    "IIT",
+    "Hauz Khas",
+    "Panchsheel Park",
+    "Chirag Delhi",
+    "Greater Kailash",
+    "Nehru Enclave",
+    "Kalkaji Mandir",
+    "Okhla NSIC",
+    "Sukhdev Vihar",
+    "Jamia Millia Islamia",
+    "Okhla Vihar",
+    "Jasola Vihar Shaheen Bagh",
+    "Kalindi Kunj",
+    "Okhla Bird Sanctuary",
+    "Botanical Garden"
+  ],
+  directions: {
+    forward: "Botanical Garden ki taraf",
+    backward: "Krishna Park Extension ki taraf"
+  }
+},
+
 
   blue: {
     name: "Blue Line",
