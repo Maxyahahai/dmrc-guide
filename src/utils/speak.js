@@ -33,17 +33,29 @@ export function buildHindiSteps(legs) {
   return steps;
 }
 
+
 export function speak(steps) {
   if (!("speechSynthesis" in window)) {
     alert("Is browser mein voice support nahi hai");
     return;
   }
-  window.speechSynthesis.cancel();
 
-  steps.forEach((text) => {
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = "hi-IN";
-    u.rate = 0.85;
-    window.speechSynthesis.speak(u);
-  });
+  const synth = window.speechSynthesis;
+
+  // Cancel only if previous speech is still running
+  if (synth.speaking || synth.pending) {
+    synth.cancel();
+  }
+
+  // Speak all instructions in one utterance
+  const utterance = new SpeechSynthesisUtterance(
+    steps.join(" ")
+  );
+
+  utterance.lang = "hi-IN";
+  utterance.rate = 0.9;
+  utterance.pitch = 1;
+
+  synth.resume();
+  synth.speak(utterance);
 }
